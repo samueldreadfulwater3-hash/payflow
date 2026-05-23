@@ -36,7 +36,7 @@
     "buffer": "^6.0.3",
     "compression": "^1.7.5",
     "date-fns": "^4.1.0",
-    "express": "^4.21.2",
+    "express": "^4.22.2",
     "javascript-time-ago": "^2.5.9",
     "react": "^19.1.0",
     "react-blockies": "^1.4.1",
